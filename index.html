@@ -1,0 +1,870 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Валентина Зданович — перманентный макияж</title>
+<link rel="stylesheet" href="fonts.css">
+<style>
+  html, body { margin: 0; background: #fbf8f1; }
+  body { --t-text-font: "Inter Tight", Arial, sans-serif; --t-headline-font: "Playfair Display", Georgia, serif; }
+</style>
+</head>
+<body>
+<main>
+<section id="vb-k27-hero" class="vb-k27" data-section-name="Первый экран" data-vibeblock-unique-section="yes" aria-labelledby="vb-k27-title">
+  <header class="vb-k27__header">
+    <nav class="vb-k27__nav" aria-label="Главное меню">
+      <div class="vb-k27__links">
+        <a class="vb-k27__about-link" href="#vb-m56-about">Обо мне</a>
+        <a href="#healed-works">Работы</a>
+        <button type="button" class="vb-k27__nav-link" popovertarget="training-preview">Обучение</button>
+      </div>
+      <a class="vb-k27__logo" href="#vb-k27-hero" aria-label="Валентина Зданович, в начало">VZ</a>
+      <a class="vb-k27__nav-book vb-k27__action t-btnflex t-btnflex_xs" href="https://ig.me/m/valentina_zdanovich_">
+        <span class="vb-k27__dot" aria-hidden="true"></span>
+        <span class="t-btnflex__text">Записаться на&nbsp;процедуру</span>
+      </a>
+    </nav>
+  </header>
+  <div class="vb-k27__screen">
+    <div class="vb-k27__layout">
+      <h1 id="vb-k27-title" class="vb-k27__title">Перманентный макияж,<br class="vb-k27__desktop-break"> который остаётся красивым<br class="vb-k27__desktop-break"> <em>и&nbsp;после заживления<img src="assets/headline-stroke.svg" width="513" height="82" alt=""></em></h1>
+      <div class="vb-k27__square" aria-hidden="true"></div>
+      <p class="vb-k27__location">Валентина Зданович · Пинск<img src="assets/location-stroke.svg" width="193" height="3" alt=""></p>
+      <p class="vb-k27__areas">Работаю с&nbsp;бровями, губами и&nbsp;веками.</p>
+      <p class="vb-k27__details">Форму и&nbsp;оттенок подбираю под&nbsp;черты вашего лица, поэтому результат выглядит естественно и&nbsp;через месяц, и&nbsp;через год.</p>
+      <p class="vb-k27__signature" aria-hidden="true">Valentina Zdanovich</p>
+      <div class="vb-k27__actions">
+        <a class="vb-k27__action vb-k27__action--filled t-btnflex t-btnflex_sm" href="https://ig.me/m/valentina_zdanovich_"><span class="t-btnflex__text">Записаться на&nbsp;процедуру</span><span class="vb-k27__dot" aria-hidden="true"></span></a>
+        <button type="button" class="vb-k27__action vb-k27__action--outlined t-btnflex t-btnflex_sm" popovertarget="training-preview"><span class="t-btnflex__text">Обучение для&nbsp;мастеров</span><span class="vb-k27__dot" aria-hidden="true"></span></button>
+      </div>
+    </div>
+    <div class="vb-k27__portal" aria-hidden="true" hidden>
+      <video src="assets/procedure.mp4" poster="assets/poster.webp" width="720" height="1280" preload="metadata" autoplay muted loop playsinline tabindex="-1"></video>
+    </div>
+  </div>
+  <aside class="vb-k27__training" id="training-preview" popover aria-labelledby="training-preview-title">
+    <button type="button" class="vb-k27__close" popovertarget="training-preview" popovertargetaction="hide" aria-label="Закрыть">×</button>
+    <h2 id="training-preview-title">Обучение для мастеров</h2>
+    <dl>
+      <dt>Обучение с нуля</dt>
+      <dd>PM-БАЗА, PM-ПРОФИЛЬ и PM-МАКСИМУМ</dd>
+      <dt>Повышение квалификации</dt>
+      <dd>Velvet Lips, Amber Shadow и Sharm Brows</dd>
+    </dl>
+    <p>Здесь появятся ссылки на страницы программ.</p>
+  </aside>
+</section>
+<style>
+.vb-k27, .vb-k27 * { box-sizing: border-box; }
+.vb-k27 input, .vb-k27 textarea, .vb-k27 select { font: inherit; }
+.vb-k27 {
+  --stage: max(680px, 100svh);
+  --film-runway: clamp(150px, 31svh, 270px);
+  position: relative;
+  min-height: var(--stage);
+  color: #fbf8f1;
+  background: #491211;
+  font-family: var(--t-text-font, "Inter Tight", Arial, sans-serif);
+}
+.vb-k27.vb-k27--active::after { content: ""; display: block; height: var(--film-runway); }
+.vb-k27 .vb-k27__screen { position: relative; height: var(--stage); overflow: clip; }
+.vb-k27.vb-k27--active .vb-k27__screen { position: sticky; top: 0; }
+.vb-k27 .vb-k27__layout {
+  --hero-copy: 1;
+  position: relative;
+  width: min(100%, 1440px);
+  height: 100%;
+  margin: auto;
+}
+.vb-k27 .vb-k27__header { position: absolute; inset: 0 0 auto; z-index: 9; color: #fbf8f1; }
+.vb-k27 .vb-k27__header--fixed { position: fixed; background: #491211; }
+.vb-k27 .vb-k27__header--light { color: #491211; background: #f4eee2; }
+.vb-k27 .vb-k27__nav {
+  width: min(100%, 1440px);
+  margin: auto;
+  padding: 8px clamp(20px, 2.78vw, 40px);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+}
+.vb-k27 .vb-k27__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(16px, 5.5vw, 80px);
+  min-height: 39px;
+}
+.vb-k27 .vb-k27__nav :is(a, button) { color: inherit; text-decoration: none; font-size: 14px; }
+.vb-k27 .vb-k27__nav-link { border: 0; padding: 0; background: transparent; font: inherit; cursor: pointer; }
+.vb-k27 .vb-k27__links :is(a, button) { transition: color 180ms ease; }
+.vb-k27 .vb-k27__links :is(a, button):hover { color: #d8c9ae; }
+.vb-k27 .vb-k27__header--light .vb-k27__links :is(a, button):hover { color: #24130f; }
+.vb-k27 .vb-k27__nav .vb-k27__logo {
+  color: #a89b70;
+  font-family: "Mrs Saint Delafield", cursive;
+  font-size: 40px;
+  line-height: 1.15;
+  text-decoration: none;
+}
+.vb-k27 .vb-k27__header--light .vb-k27__logo { color: #645833; }
+.vb-k27 .vb-k27__nav .vb-k27__nav-book {
+  justify-self: end;
+  gap: 15px;
+  min-height: 39px;
+  padding: 0;
+  background: transparent;
+}
+.vb-k27 .vb-k27__title,
+.vb-k27 .vb-k27__location,
+.vb-k27 .vb-k27__areas,
+.vb-k27 .vb-k27__details,
+.vb-k27 .vb-k27__actions,
+.vb-k27 .vb-k27__signature { position: absolute; opacity: var(--hero-copy); }
+.vb-k27 .vb-k27__title {
+  top: 11.28%; left: 50%; transform: translateX(-50%);
+  width: min(92%, 720px);
+  margin: 0;
+  text-align: center;
+  font: 400 clamp(32px, 3.48vw, 50px)/1 var(--t-headline-font, "Playfair Display", Georgia, serif);
+  color: #f4eee2;
+}
+.vb-k27 .vb-k27__title em { position: relative; display: inline-block; color: #fbf8f1; }
+.vb-k27 .vb-k27__title img { position: absolute; top: -19%; left: 50%; transform: translateX(-50%); height: auto; max-width: 112%; pointer-events: none; }
+.vb-k27 .vb-k27__square {
+  position: absolute;
+  top: 40.35%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: clamp(155px, 14.58vw, 244px);
+  aspect-ratio: 1;
+  background: #24130f url("assets/poster.webp") center / cover;
+}
+.vb-k27--active .vb-k27__square { background: transparent; }
+.vb-k27 .vb-k27__location, .vb-k27 .vb-k27__areas, .vb-k27 .vb-k27__details {
+  margin: 0;
+  color: #d8c9ae;
+  font-size: 14px;
+  line-height: 1.33;
+}
+.vb-k27 .vb-k27__location { top: 39%; right: calc(50% + clamp(78px, 7.29vw, 122px) + 22px); white-space: nowrap; }
+.vb-k27 .vb-k27__location img { display: block; margin: 4px 0 0 2px; }
+.vb-k27 .vb-k27__areas { top: 60%; left: 18.75%; width: 171px; }
+.vb-k27 .vb-k27__details { top: 50%; left: 66.67%; width: min(24%, 285px); }
+.vb-k27 .vb-k27__signature {
+  z-index: 1;
+  inset: auto 0 0;
+  margin: 0;
+  transform: translateY(25%);
+  text-align: center;
+  font: 400 clamp(80px, 15.76vw, 227px)/1 "Mrs Saint Delafield", cursive;
+  color: rgb(132 121 73 / 30%);
+  white-space: nowrap;
+  pointer-events: none;
+}
+.vb-k27 .vb-k27__actions {
+  z-index: 3;
+  top: 76.5%;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  width: max-content;
+  max-width: calc(100% - 32px);
+}
+.vb-k27 .vb-k27__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 31px;
+  min-height: 39px;
+  padding: 9px 11px;
+  border: 1px solid transparent;
+  border-radius: 0;
+  overflow: visible;
+  color: #fbf8f1;
+  font: 400 14px/1.2 var(--t-text-font, "Inter Tight", Arial, sans-serif);
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.vb-k27 .vb-k27__action--filled { background: #645833; }
+.vb-k27 .vb-k27__action--outlined { border-color: #fbf8f1; background: transparent; }
+.vb-k27 :is(.vb-k27__action, .vb-k27__links a, .vb-k27__links button, .vb-k27__logo, .vb-k27__close):focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.vb-k27 .vb-k27__dot { position: relative; display: inline-block; flex: none; width: 5px; height: 5px; background: url("assets/dot.svg") center no-repeat; border-radius: 50%; }
+.vb-k27 .vb-k27__header--light .vb-k27__dot { background: currentColor; }
+.vb-k27 .vb-k27__dot::after { content: ""; position: absolute; inset: -4px; border: 1px solid currentColor; border-radius: 50%; transform: scale(.35); opacity: 0; transition: transform 450ms cubic-bezier(.16,1,.3,1), opacity 300ms; }
+.vb-k27 .vb-k27__action:is(:hover, :focus-visible) .vb-k27__dot::after { transform: scale(1); opacity: 1; }
+.vb-k27 .vb-k27__portal {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  overflow: hidden;
+  pointer-events: none;
+  background: #24130f url("assets/poster.webp") center / cover;
+}
+.vb-k27 .vb-k27__portal::after { content: ""; position: absolute; inset: 0; background: #24130f; opacity: var(--scrim, 0); }
+.vb-k27 .vb-k27__portal video {
+  position: absolute;
+  left: var(--film-x);
+  top: var(--film-y);
+  width: var(--film-width);
+  height: auto;
+  transform: translate(-50%, -50%);
+  display: block;
+}
+.vb-k27 .vb-k27__training {
+  position: fixed;
+  inset: auto clamp(16px, 4vw, 60px) clamp(16px, 4vw, 60px) auto;
+  width: min(390px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: 0;
+  padding: 26px;
+  border: 1px solid #d8c9ae;
+  color: #491211;
+  background: #fbf8f1;
+}
+.vb-k27 .vb-k27__training::backdrop { background: rgb(36 19 15 / 38%); }
+.vb-k27 .vb-k27__training h2 { margin: 0 34px 20px 0; font: 400 28px/1.1 var(--t-headline-font, "Playfair Display", Georgia, serif); }
+.vb-k27 .vb-k27__training dt { border-top: 1px solid #d8c9ae; padding-top: 12px; }
+.vb-k27 .vb-k27__training dd { margin: 4px 0 12px; color: #645833; font-size: 14px; line-height: 1.4; }
+.vb-k27 .vb-k27__training p { margin: 20px 0 0; color: #645833; font-size: 14px; }
+.vb-k27 .vb-k27__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  font-size: 26px;
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .vb-k27 .vb-k27__areas { left: 12%; }
+}
+@media (max-width: 640px) {
+  .vb-k27 { --stage: max(665px, 98svh); --film-runway: clamp(120px, 20svh, 165px); }
+  .vb-k27 .vb-k27__nav {
+    grid-template-columns: 1fr auto;
+    padding: 6px 18px;
+    row-gap: 0;
+  }
+  .vb-k27 .vb-k27__nav .vb-k27__logo { grid-area: 1 / 1; justify-self: start; font-size: 34px; }
+  .vb-k27 .vb-k27__nav .vb-k27__nav-book { grid-area: 1 / 2; font-size: 12px; min-height: 37px; gap: 9px; }
+  .vb-k27 .vb-k27__links { grid-area: 2 / 1 / 3 / 3; min-height: 26px; gap: 24px; }
+  .vb-k27 .vb-k27__links :is(a, button) { font-size: 12px; }
+  .vb-k27 .vb-k27__title { top: 14%; width: min(92%, 435px); font-size: clamp(28px, 7.25vw, 42px); }
+  .vb-k27 .vb-k27__desktop-break { display: none; }
+  .vb-k27 .vb-k27__square { top: 39%; width: clamp(142px, 40vw, 210px); }
+  .vb-k27 .vb-k27__location { top: 34%; left: 50%; right: auto; transform: translateX(-50%); }
+  .vb-k27 .vb-k27__location img { margin-inline: auto; }
+  .vb-k27 .vb-k27__areas, .vb-k27 .vb-k27__details { top: 66%; font-size: 12px; }
+  .vb-k27 .vb-k27__areas { left: 5%; width: 31%; }
+  .vb-k27 .vb-k27__details { left: 43%; width: 52%; }
+  .vb-k27 .vb-k27__actions {
+    top: 80%;
+    width: min(91%, 405px);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .vb-k27 .vb-k27__actions .vb-k27__action { font-size: clamp(12px, 3.1vw, 14px); gap: 7px; min-height: 44px; padding-inline: 7px; text-align: left; white-space: normal; }
+  .vb-k27 .vb-k27__signature { font-size: 17vw; }
+}
+@media (min-width: 481px) and (max-width: 640px) {
+  .vb-k27 .vb-k27__areas, .vb-k27 .vb-k27__details { top: 72%; }
+  .vb-k27 .vb-k27__actions { top: 85%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-k27 .vb-k27__dot::after, .vb-k27 .vb-k27__links :is(a, button) { transition: none; }
+}
+</style>
+<script>
+(function () {
+  const hero = document.getElementById('vb-k27-hero');
+  if (!hero) return;
+  function prepare() {
+    const portal = hero.querySelector('.vb-k27__portal');
+    const video = portal.querySelector('video');
+    const screen = hero.querySelector('.vb-k27__screen');
+    const layout = hero.querySelector('.vb-k27__layout');
+    const header = hero.querySelector('.vb-k27__header');
+    const square = hero.querySelector('.vb-k27__square');
+    const heroActions = hero.querySelector('.vb-k27__actions');
+    const lightSections = document.querySelectorAll('#healed-works, #vb-p81-eyeliner, #vb-c43-awards');
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const clamp = n => Math.min(1, Math.max(0, n));
+    const ease = n => n * n * (3 - 2 * n);
+    const mix = (from, to, amount) => from + (to - from) * amount;
+    const px = n => n.toFixed(1) + 'px';
+    let pending = false;
+
+    function update() {
+      pending = false;
+      const heroBox = hero.getBoundingClientRect();
+      const headerHeight = header.offsetHeight;
+      const headerMiddle = headerHeight / 2;
+      const headerThreshold = headerHeight + 1;
+      const isPastHero = heroBox.bottom <= headerThreshold;
+      const onLight = isPastHero && Array.from(lightSections).some(section => {
+        const box = section.getBoundingClientRect();
+        return box.top <= headerThreshold && box.bottom > headerMiddle;
+      });
+      header.classList.toggle('vb-k27__header--fixed', isPastHero);
+      header.classList.toggle('vb-k27__header--light', onLight);
+
+      if (!hero.classList.contains('vb-k27--active')) return;
+
+      const screenBox = screen.getBoundingClientRect();
+      const anchor = square.getBoundingClientRect();
+      const { width, height } = screenBox;
+      const travel = Math.max(1, heroBox.height - height);
+      const expansion = ease(clamp((-heroBox.top - travel * .1) / (travel * .9)));
+      const cutTop = mix(anchor.top - screenBox.top, 0, expansion);
+      const cutRight = mix(anchor.right - screenBox.left, width, expansion);
+      const cutBottom = mix(anchor.bottom - screenBox.top, height, expansion);
+      const cutLeft = mix(anchor.left - screenBox.left, 0, expansion);
+      const filmRatio = video.videoWidth ? video.videoWidth / video.videoHeight : 720 / 1280;
+
+      portal.style.clipPath = 'inset(' + [cutTop, width - cutRight, height - cutBottom, cutLeft].map(px).join(' ') + ')';
+      portal.style.setProperty('--film-x', px((cutLeft + cutRight) / 2));
+      portal.style.setProperty('--film-y', px((cutTop + cutBottom) / 2));
+      portal.style.setProperty('--film-width', px(Math.max(cutRight - cutLeft, (cutBottom - cutTop) * filmRatio)));
+      portal.style.setProperty('--scrim', (.38 * expansion).toFixed(3));
+
+      const copyOpacity = 1 - ease(clamp((expansion - .06) / .66));
+      layout.style.setProperty('--hero-copy', copyOpacity);
+      heroActions.inert = copyOpacity < .12;
+
+      const filmVisible = screenBox.top + cutBottom > 0 && screenBox.top + cutTop < window.innerHeight;
+      portal.hidden = !filmVisible || Boolean(video.error);
+      if (!portal.hidden && video.paused) video.play().catch(() => {});
+      if (!filmVisible && !video.paused) video.pause();
+    }
+    function schedule() {
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(update);
+    }
+    function syncHeaderHeight() {
+      document.documentElement.style.setProperty('--landing-nav-height', px(header.offsetHeight));
+      schedule();
+    }
+    function syncMotion() {
+      const animate = !motion.matches && !video.error;
+      hero.classList.toggle('vb-k27--active', animate);
+      if (!animate) {
+        portal.hidden = true;
+        video.pause();
+        heroActions.inert = false;
+        layout.style.removeProperty('--hero-copy');
+      }
+      schedule();
+    }
+
+    video.muted = true;
+    video.addEventListener('loadedmetadata', schedule);
+    video.addEventListener('error', syncMotion);
+    motion.addEventListener('change', syncMotion);
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', syncHeaderHeight, { passive: true });
+    window.addEventListener('load', syncHeaderHeight, { once: true });
+    syncHeaderHeight();
+    syncMotion();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', prepare, { once: true });
+  else prepare();
+})();
+</script>
+
+<section class="healed-works" id="healed-works" aria-labelledby="healed-works-title" data-section-name="Работы после заживления">
+  <div class="healed-works__heading">
+    <h2 id="healed-works-title">Работы <em>после заживления</em></h2>
+    <p>Фото и техники уточняются.</p>
+  </div>
+  <ul class="healed-works__row" role="list" aria-label="Подборка работ по зонам" tabindex="0">
+    <li>
+      <figure class="healed-works__work">
+        <div class="healed-works__placeholder">Место для фото</div>
+        <figcaption>
+          <strong>Брови</strong>
+          <span>Техника уточняется</span>
+        </figcaption>
+      </figure>
+    </li>
+    <li>
+      <figure class="healed-works__work">
+        <div class="healed-works__placeholder">Место для фото</div>
+        <figcaption>
+          <strong>Губы</strong>
+          <span>Техника уточняется</span>
+        </figcaption>
+      </figure>
+    </li>
+    <li>
+      <figure class="healed-works__work">
+        <div class="healed-works__placeholder">Место для фото</div>
+        <figcaption>
+          <strong>Веки</strong>
+          <span>Стрелка с растушёвкой</span>
+        </figcaption>
+      </figure>
+    </li>
+  </ul>
+</section>
+<style>
+.healed-works,
+.healed-works * { box-sizing: border-box; }
+.healed-works {
+  --page-gutter: clamp(20px, 5vw, 72px);
+  --work-gap: clamp(16px, 2vw, 32px);
+  --work-line: #d8c9ae;
+  padding-block: clamp(64px, 8vw, 120px);
+  scroll-margin-top: var(--landing-nav-height, 68px);
+  color: #491211;
+  background: #f4eee2;
+  font-family: var(--t-text-font, "Inter Tight", sans-serif);
+}
+.healed-works__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px 24px;
+  max-width: 1440px;
+  margin: 0 auto clamp(26px, 4vw, 52px);
+  padding-inline: var(--page-gutter);
+}
+.healed-works__heading h2 {
+  margin: 0;
+  font: 400 clamp(36px, 5.3vw, 76px)/1.02 var(--t-headline-font, "Playfair Display", Georgia, serif);
+  letter-spacing: -.035em;
+}
+.healed-works__heading h2 em { display: inline-block; }
+.healed-works__heading p { margin: 0; color: #645833; font-size: 14px; line-height: 1.4; }
+.healed-works__row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--work-gap);
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 var(--page-gutter);
+  list-style: none;
+}
+.healed-works__row:focus-visible { outline: 2px solid #491211; outline-offset: -3px; }
+.healed-works__work { margin: 0; }
+.healed-works__placeholder,
+.healed-works__work img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+.healed-works__work img { height: auto; object-fit: contain; background: #fbf8f1; }
+.healed-works__placeholder {
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--work-line);
+  outline: 1px solid var(--work-line);
+  outline-offset: -12px;
+  background: #fbf8f1;
+  color: #645833;
+  font-size: 14px;
+}
+.healed-works__work figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 12px;
+  padding: 14px 0 15px;
+  border-bottom: 1px solid var(--work-line);
+}
+.healed-works__work strong {
+  font: 400 clamp(25px, 2.45vw, 35px)/1 var(--t-headline-font, "Playfair Display", Georgia, serif);
+}
+.healed-works__work figcaption span { color: #645833; font-size: 14px; line-height: 1.3; }
+@media (max-width: 720px) {
+  .healed-works__heading h2 em { display: block; }
+  .healed-works__row {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 84%;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    padding-block-end: 10px;
+    scroll-padding-inline: var(--page-gutter);
+    scroll-snap-type: x mandatory;
+  }
+  .healed-works__row li { scroll-snap-align: start; }
+}
+</style>
+
+<section id="vb-m56-about" class="vb-m56" data-section-name="О Валентине" data-vibeblock-unique-section="yes" aria-labelledby="vb-m56-title">
+  <div class="vb-m56__screen">
+    <div class="vb-m56__inner">
+      <div class="vb-m56__portrait"><img src="assets/valentina.webp" alt="Валентина Зданович в красном жакете" width="1150" height="1725"></div>
+      <div class="vb-m56__copy">
+        <h2 id="vb-m56-title">Меня зовут<br><em>Валентина Зданович</em></h2>
+        <p class="vb-m56__role">Мастер перманентного макияжа, преподаватель, автор техник Amber Shadow и&nbsp;Sharm Brows, судья и&nbsp;спикер</p>
+        <div class="vb-m56__bio">
+          <p>Каждую работу я&nbsp;начинаю с&nbsp;вашего лица: смотрю на&nbsp;пропорции, подтон кожи и&nbsp;то, как&nbsp;вы&nbsp;привыкли краситься. Мне&nbsp;важно, чтобы брови, губы или&nbsp;стрелка выглядели вашими, только аккуратнее и&nbsp;выразительнее, и&nbsp;радовали вас после заживления.</p>
+          <p>Многие приходят ко&nbsp;мне с&nbsp;волнением, а&nbsp;кто-то уже&nbsp;обжёгся на&nbsp;работе другого мастера. Поэтому на&nbsp;процедуре я&nbsp;рядом, объясняю каждый шаг и&nbsp;никуда не&nbsp;тороплю.</p>
+          <p>Если желаемая форма будет смотреться неестественно, я&nbsp;скажу об&nbsp;этом честно, потому что ваш&nbsp;результат и&nbsp;моя&nbsp;репутация мне дороже одной записи.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+.vb-m56, .vb-m56 * { box-sizing: border-box; }
+.vb-m56 input, .vb-m56 textarea, .vb-m56 select { font: inherit; }
+.vb-m56 {
+  position: relative;
+  color: #f4eee2;
+  font-family: var(--t-text-font, "Inter Tight", Arial, sans-serif);
+  scroll-margin-top: 68px;
+}
+.vb-m56 .vb-m56__screen {
+  position: relative;
+  min-height: max(690px, 100svh);
+  display: grid;
+  align-items: center;
+  background: linear-gradient(rgb(36 19 15 / 56%), rgb(36 19 15 / 62%)), #24130f url("assets/poster.webp") center 46% / cover;
+}
+.vb-m56.vb-m56--active { scroll-margin-top: 0; }
+.vb-m56.vb-m56--active::after { content: ""; display: block; height: 78svh; }
+.vb-m56--active .vb-m56__screen { position: sticky; top: 0; z-index: 3; background: none; }
+.vb-m56 .vb-m56__inner {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 20px;
+  width: min(100%, 1440px);
+  margin: auto;
+  padding: 82px clamp(20px, 2.78vw, 40px) 72px;
+  opacity: var(--about-copy, 1);
+}
+.vb-m56 .vb-m56__portrait { width: min(100%, 554px); aspect-ratio: 554 / 350; position: relative; overflow: hidden; }
+.vb-m56 .vb-m56__portrait img { position: absolute; left: 0; top: -28.74%; width: 100%; height: auto; }
+.vb-m56 .vb-m56__copy { max-width: 550px; }
+.vb-m56 h2 {
+  margin: 0;
+  font: 400 clamp(32px, 3.48vw, 50px)/1 var(--t-headline-font, "Playfair Display", Georgia, serif);
+}
+.vb-m56 .vb-m56__role { color: #e0d5b6; max-width: 436px; margin: 20px 0 0; }
+.vb-m56 .vb-m56__bio { color: #f4eee2; max-width: 418px; margin-top: clamp(30px, 7.5vh, 80px); }
+.vb-m56 .vb-m56__role, .vb-m56 .vb-m56__bio { font-size: 14px; line-height: 1.33; }
+.vb-m56 .vb-m56__bio p { margin: 0 0 1.15em; }
+.vb-m56 .vb-m56__bio p:last-child { margin-bottom: 0; }
+@media (max-width: 760px) {
+  .vb-m56 .vb-m56__inner { gap: 25px; }
+  .vb-m56 .vb-m56__bio { margin-top: 30px; }
+}
+@media (max-width: 640px) {
+  .vb-m56 .vb-m56__inner { grid-template-columns: minmax(0, 1fr); padding: 86px 20px 48px; gap: 25px; max-width: 490px; }
+  .vb-m56 .vb-m56__portrait { aspect-ratio: 554 / 350; }
+  .vb-m56 .vb-m56__role { margin-top: 13px; }
+  .vb-m56 .vb-m56__bio { margin-top: 25px; }
+  .vb-m56 .vb-m56__role, .vb-m56 .vb-m56__bio { font-size: 14px; }
+  .vb-m56 .vb-m56__screen { min-height: 100svh; }
+  .vb-m56.vb-m56--active::after { height: 42svh; }
+}
+</style>
+
+<section id="vb-p81-eyeliner" class="vb-p81" data-section-name="Стрелка с растушёвкой" data-vibeblock-unique-section="yes" aria-labelledby="vb-p81-title">
+  <div class="vb-p81__screen">
+    <div class="vb-p81__inner">
+      <h2 id="vb-p81-title">Моя любимая зона&nbsp;— веки.</h2>
+      <p class="vb-p81__description"><span class="vb-p81__text">Стрелку с растушёвкой многие мастера обходят стороной, потому что здесь нет права на ошибку, а я люблю её как раз за эту точность.</span></p>
+      <div class="vb-p81__image"><img src="assets/eyeliner.webp" width="640" height="427" alt="Валентина Зданович за работой" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<style>
+.vb-p81, .vb-p81 * { box-sizing: border-box; }
+.vb-p81 input, .vb-p81 textarea, .vb-p81 select { font: inherit; }
+.vb-p81 {
+  position: relative;
+  z-index: 4;
+  background: #fbf8f1;
+  color: #491211;
+  font-family: var(--t-headline-font, "Playfair Display", Georgia, serif);
+}
+.vb-p81 .vb-p81__screen { display: grid; place-items: center; min-height: max(620px, 93svh); }
+.vb-p81.vb-p81--active::after { content: ""; display: block; height: 90svh; }
+.vb-p81--active .vb-p81__screen { position: sticky; top: 0; }
+.vb-p81 .vb-p81__inner { text-align: center; width: min(100% - 40px, 742px); padding: 82px 0 55px; }
+.vb-p81 h2, .vb-p81 .vb-p81__description { margin: 0; font-size: clamp(27px, 2.78vw, 40px); font-weight: 400; line-height: 1.07; }
+.vb-p81 h2 { font-style: italic; }
+.vb-p81 .vb-p81__description { text-wrap: pretty; }
+.vb-p81 .vb-p81__word { display: inline-block; white-space: nowrap; }
+.vb-p81 .vb-p81__letter { color: rgb(73 18 17 / var(--ink, .35)); }
+.vb-p81 .vb-p81__image { position: relative; overflow: hidden; width: clamp(145px, 14.58vw, 210px); aspect-ratio: 1; margin: clamp(28px, 5vw, 70px) auto 0; }
+.vb-p81 .vb-p81__image img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.vb-p81 .vb-p81__text--sr { position: absolute; width: 1px; height: 1px; padding: 0; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
+@media (max-width: 640px) {
+  .vb-p81 .vb-p81__screen { min-height: max(560px, 94svh); }
+  .vb-p81 .vb-p81__inner { padding-block: 75px 40px; }
+  .vb-p81.vb-p81--active::after { height: 72svh; }
+  .vb-p81 h2, .vb-p81 .vb-p81__description { font-size: clamp(25px, 6.4vw, 34px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-p81 .vb-p81__letter { color: inherit; }
+}
+</style>
+<script>
+(function () {
+  const root = document.getElementById('vb-p81-eyeliner');
+  if (!root) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const screen = root.querySelector('.vb-p81__screen');
+  const fullText = root.querySelector('.vb-p81__text');
+  const split = document.createElement('span');
+  split.setAttribute('aria-hidden', 'true');
+  const letters = [];
+  for (const word of fullText.textContent.trim().split(/\s+/u)) {
+    if (letters.length) split.append(' ');
+    const group = document.createElement('span');
+    group.className = 'vb-p81__word';
+    const characters = Array.from(word);
+    for (const character of characters) {
+      const letter = document.createElement('span');
+      letter.className = 'vb-p81__letter';
+      letter.textContent = character;
+      group.append(letter);
+      letters.push(letter);
+    }
+    split.append(group);
+  }
+  fullText.classList.add('vb-p81__text--sr');
+  fullText.after(split);
+  let pending = false;
+  let lastProgress = -1;
+
+  function paint() {
+    pending = false;
+    if (motion.matches) return;
+    const bounds = root.getBoundingClientRect();
+    const runway = bounds.height - screen.offsetHeight;
+    const progress = Math.min(1, Math.max(0, (-bounds.top - runway * .04) / (runway * .76)));
+    if (progress === lastProgress) return;
+    lastProgress = progress;
+    const edge = progress * (letters.length + 8);
+    letters.forEach((letter, index) => {
+      const dark = Math.min(1, Math.max(0, (edge - index) / 8));
+      letter.style.setProperty('--ink', (.35 + dark * .65).toFixed(2));
+    });
+  }
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(paint);
+  }
+  function syncMotion() {
+    root.classList.toggle('vb-p81--active', !motion.matches);
+    schedule();
+  }
+  addEventListener('scroll', schedule, { passive: true });
+  addEventListener('resize', schedule, { passive: true });
+  motion.addEventListener('change', syncMotion);
+  syncMotion();
+})();
+</script>
+
+<section id="vb-c43-awards" class="vb-c43" data-section-name="Награды и дипломы" data-vibeblock-unique-section="yes" aria-labelledby="vb-c43-title">
+  <div class="vb-c43__inner">
+    <div class="vb-c43__intro">
+      <h2 id="vb-c43-title"><img src="assets/left-mark.svg" width="19" height="36" alt="">Награды и&nbsp;дипломы<img src="assets/right-mark.svg" width="15" height="37" alt=""></h2>
+      <p>Я регулярно участвую в&nbsp;чемпионатах по&nbsp;перманентному макияжу, выступаю спикером в&nbsp;Беларуси и&nbsp;СНГ и&nbsp;сужу конкурсы. Это помогает держать высокую планку в&nbsp;каждой работе.</p>
+    </div>
+    <div class="vb-c43__content">
+      <ul class="vb-c43__list">
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="0"><span class="t-btnflex__text">Чемпион Global 2025 и&nbsp;2026 в&nbsp;номинации «Стрелка с&nbsp;растушёвкой»</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="1"><span class="t-btnflex__text">Победитель чемпионата мира Diamand 2025, губы</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="2"><span class="t-btnflex__text">Обладатель Гран-при Global 2026</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="3"><span class="t-btnflex__text">Призёр Global, WULOP и&nbsp;Etalon Mix</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="4"><span class="t-btnflex__text">Амбассадор Hanafy в&nbsp;Беларуси</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="5"><span class="t-btnflex__text">Автор техник Amber Shadow и&nbsp;Sharm Brows</span></button></li>
+        <li><button class="vb-c43__row t-btnflex t-btnflex_md" type="button" data-photo="6"><span class="t-btnflex__text">Основатель студии Lab sight</span></button></li>
+      </ul>
+      <button class="vb-c43__cta t-btnflex t-btnflex_sm" type="button" data-photo="0">
+        <span class="t-btnflex__text">Смотреть все дипломы</span>
+        <span class="vb-c43__dot" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+  <div class="vb-c43__preview" aria-hidden="true">
+    <img src="assets/event-work.webp" width="980" height="1455" loading="lazy" alt="Валентина во время демонстрации техники">
+    <img src="assets/event-photo.webp" width="960" height="1280" loading="lazy" alt="Валентина на мероприятии">
+    <img src="assets/awards-red-suit.webp" width="733" height="1100" loading="lazy" alt="Валентина в красном костюме">
+    <img src="assets/awards-white-shirt.webp" width="733" height="1100" loading="lazy" alt="Портрет Валентины в белой рубашке">
+    <img src="assets/awards-closeup.webp" width="707" height="1100" loading="lazy" alt="Крупный портрет Валентины">
+    <img src="assets/awards-studio.webp" width="733" height="1100" loading="lazy" alt="Валентина в студии">
+    <img src="assets/awards-profile.webp" width="733" height="1100" loading="lazy" alt="Портрет Валентины в профиль">
+  </div>
+  <dialog class="vb-c43__gallery" aria-labelledby="vb-c43-gallery-title">
+    <div class="vb-c43__gallery-inner">
+      <div class="vb-c43__gallery-head">
+        <h3 id="vb-c43-gallery-title">Фотографии Валентины</h3>
+        <button type="button" class="vb-c43__gallery-button t-btnflex t-btnflex_xs" data-close aria-label="Закрыть"><span class="t-btnflex__text">×</span></button>
+      </div>
+      <img class="vb-c43__gallery-photo" alt="">
+      <div class="vb-c43__gallery-nav">
+        <button type="button" class="vb-c43__gallery-button t-btnflex t-btnflex_xs" data-step="-1" aria-label="Предыдущее фото"><span class="t-btnflex__text">←</span></button>
+        <span class="vb-c43__count" aria-live="polite"></span>
+        <button type="button" class="vb-c43__gallery-button t-btnflex t-btnflex_xs" data-step="1" aria-label="Следующее фото"><span class="t-btnflex__text">→</span></button>
+      </div>
+    </div>
+  </dialog>
+</section>
+<style>
+.vb-c43, .vb-c43 * { box-sizing: border-box; }
+.vb-c43 input, .vb-c43 textarea, .vb-c43 select { font: inherit; }
+.vb-c43 {
+  position: relative;
+  z-index: 4;
+  background: #fbf8f1;
+  color: #24130f;
+  font-family: var(--t-text-font, "Inter Tight", Arial, sans-serif);
+}
+.vb-c43 .vb-c43__inner { width: min(100%, 1440px); margin: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; padding: clamp(82px, 11.1vw, 160px) clamp(20px, 2.78vw, 40px) clamp(85px, 6.95vw, 100px); }
+.vb-c43 .vb-c43__intro h2 { display: flex; align-items: center; gap: 9px; margin: 10px 0 19px; font-size: 14px; line-height: 1.33; font-weight: 400; }
+.vb-c43 .vb-c43__intro h2 img { flex: none; }
+.vb-c43 .vb-c43__intro p { max-width: 345px; margin: 0; font-size: 14px; line-height: 1.33; }
+.vb-c43 .vb-c43__list { list-style: none; margin: 0; padding: 0; }
+.vb-c43 .vb-c43__list li { position: relative; margin: 0; padding: 0; background: url("assets/rule.svg") left top repeat-x; }
+.vb-c43 .vb-c43__list li:last-child { box-shadow: inset 0 -1px rgb(132 121 73 / 50%); }
+.vb-c43 .vb-c43__row { width: 100%; min-height: 62px; height: auto; justify-content: flex-start; padding: 15px 0; border: 0; border-radius: 0; background: transparent; color: #74693e; text-align: left; white-space: normal; font: 400 clamp(19px, 1.67vw, 24px)/1.33 var(--t-text-font, "Inter Tight", Arial, sans-serif); cursor: pointer; transition: color 230ms; }
+.vb-c43 .vb-c43__row .t-btnflex__text { text-align: left; }
+.vb-c43 .vb-c43__list li:first-child .t-btnflex__text { max-width: 497px; }
+.vb-c43 .vb-c43__row:is(:hover, :focus-visible) { color: #491211; }
+.vb-c43 .vb-c43__row:focus-visible, .vb-c43 .vb-c43__cta:focus-visible, .vb-c43 .vb-c43__gallery-button:focus-visible { outline: 2px solid #491211; outline-offset: 3px; }
+.vb-c43 .vb-c43__preview {
+  position: fixed;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: clamp(145px, 15vw, 218px);
+  height: clamp(176px, 18vw, 255px);
+  transform: translate3d(var(--preview-x, -300px), var(--preview-y, -300px), 0) translate(-50%, -50%);
+  pointer-events: none;
+}
+.vb-c43 .vb-c43__preview--tracking { transition: transform 155ms cubic-bezier(.2,.7,.25,1); }
+.vb-c43 .vb-c43__preview img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  transform: scale(.92);
+  transition: opacity 170ms ease, transform 270ms cubic-bezier(.16,1,.3,1);
+}
+.vb-c43 .vb-c43__preview .vb-c43__preview--visible { z-index: 1; opacity: 1; transform: scale(1); }
+.vb-c43 .vb-c43__cta { display: inline-flex; align-items: center; gap: 31px; min-height: 39px; margin-top: clamp(40px, 5.56vw, 80px); padding: 9px 11px; border: 0; border-radius: 0; background: #847949; color: #fbf8f1; font: 400 14px/1.2 var(--t-text-font, "Inter Tight", Arial, sans-serif); cursor: pointer; }
+.vb-c43 .vb-c43__dot { position: relative; width: 5px; height: 5px; background: url("assets/dot.svg") center no-repeat; border-radius: 50%; }
+.vb-c43 .vb-c43__dot::after { content: ""; position: absolute; inset: -4px; border: 1px solid currentColor; border-radius: 50%; transform: scale(.35); opacity: 0; transition: transform 450ms cubic-bezier(.16,1,.3,1), opacity 300ms; }
+.vb-c43 .vb-c43__cta:is(:hover, :focus-visible) .vb-c43__dot::after { transform: scale(1); opacity: 1; }
+.vb-c43 .vb-c43__gallery { padding: 0; border: 0; width: min(90vw, 640px); max-height: 94svh; color: #491211; background: #fbf8f1; }
+.vb-c43 .vb-c43__gallery::backdrop { background: rgb(36 19 15 / 80%); }
+.vb-c43 .vb-c43__gallery-inner { display: grid; gap: 12px; padding: 12px clamp(14px, 3.3vw, 28px); }
+.vb-c43 .vb-c43__gallery-head, .vb-c43 .vb-c43__gallery-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.vb-c43 .vb-c43__gallery-head h3 { margin: 0; font: 400 clamp(19px, 3vw, 27px)/1.2 var(--t-headline-font, "Playfair Display", Georgia, serif); }
+.vb-c43 .vb-c43__gallery-photo { width: auto; height: auto; max-width: 100%; max-height: 68svh; object-fit: contain; justify-self: center; }
+.vb-c43 .vb-c43__gallery-button { width: 44px; min-height: 44px; padding: 0; border: 1px solid #847949; border-radius: 0; background: transparent; color: #491211; font: 400 20px/1 var(--t-text-font, "Inter Tight", Arial, sans-serif); cursor: pointer; }
+@media (max-width: 760px) {
+  .vb-c43 .vb-c43__inner { grid-template-columns: 1fr; gap: 34px; }
+  .vb-c43 .vb-c43__preview { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vb-c43 .vb-c43__preview, .vb-c43 .vb-c43__preview img, .vb-c43 .vb-c43__row, .vb-c43 .vb-c43__dot::after { transition: none; }
+}
+</style>
+<script>
+(function () {
+  const root = document.getElementById('vb-c43-awards');
+  if (!root) return;
+  const list = root.querySelector('.vb-c43__list');
+  const previewBox = root.querySelector('.vb-c43__preview');
+  const previews = Array.from(previewBox.querySelectorAll('img'));
+  const desktop = matchMedia('(min-width: 761px)');
+  const gallery = root.querySelector('.vb-c43__gallery');
+  const image = gallery.querySelector('.vb-c43__gallery-photo');
+  const count = gallery.querySelector('.vb-c43__count');
+  let active = -1;
+  let current = 0;
+
+  function switchPreview(index) {
+    if (active === index) return;
+    previews[active]?.classList.remove('vb-c43__preview--visible');
+    previews[index]?.classList.add('vb-c43__preview--visible');
+    active = index;
+  }
+  function movePreview(row, x, y) {
+    if (!desktop.matches || gallery.open) return;
+    const halfWidth = previewBox.offsetWidth / 2;
+    const halfHeight = previewBox.offsetHeight / 2;
+    const safeX = Math.min(innerWidth - halfWidth - 12, Math.max(halfWidth + 12, x));
+    const safeY = Math.min(innerHeight - halfHeight - 12, Math.max(halfHeight + 12, y));
+    previewBox.classList.toggle('vb-c43__preview--tracking', active !== -1);
+    previewBox.style.setProperty('--preview-x', safeX + 'px');
+    previewBox.style.setProperty('--preview-y', safeY + 'px');
+    switchPreview(Number(row.dataset.photo));
+  }
+  function trackPointer(event) {
+    if (event.pointerType !== 'mouse') return;
+    const row = event.target.closest('.vb-c43__row');
+    if (row) movePreview(row, event.clientX, event.clientY);
+    else switchPreview(-1);
+  }
+  function show(index) {
+    current = (index + previews.length) % previews.length;
+    image.src = previews[current].getAttribute('src');
+    image.alt = previews[current].alt;
+    count.textContent = (current + 1) + ' / ' + previews.length;
+  }
+
+  list.addEventListener('pointerover', trackPointer);
+  list.addEventListener('pointermove', trackPointer);
+  list.addEventListener('pointerleave', () => switchPreview(-1));
+  list.addEventListener('focusin', event => {
+    const row = event.target.closest('.vb-c43__row');
+    if (!row?.matches(':focus-visible')) return;
+    const box = row.getBoundingClientRect();
+    movePreview(row, box.left + box.width * .78, box.top + box.height / 2);
+  });
+  list.addEventListener('focusout', event => {
+    if (!list.contains(event.relatedTarget)) switchPreview(-1);
+  });
+  desktop.addEventListener('change', () => switchPreview(-1));
+  root.querySelectorAll('[data-photo]').forEach(button => {
+    button.addEventListener('click', () => {
+      switchPreview(-1);
+      show(Number(button.dataset.photo));
+      gallery.showModal();
+    });
+  });
+  gallery.querySelector('[data-close]').addEventListener('click', () => gallery.close());
+  gallery.querySelectorAll('[data-step]').forEach(button => {
+    button.addEventListener('click', () => show(current + Number(button.dataset.step)));
+  });
+  gallery.addEventListener('click', event => {
+    if (event.target === gallery) gallery.close();
+  });
+  gallery.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') show(current - 1);
+    if (event.key === 'ArrowRight') show(current + 1);
+  });
+})();
+</script>
+
+</main>
+</body>
+</html>
